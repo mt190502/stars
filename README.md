@@ -1014,7 +1014,7 @@
 - [lazypwny751/manyak.py](https://github.com/lazypwny751/manyak.py) - Manyak.py is a discord.py based discord bot
 - [WSA-Community/WSAGAScript](https://github.com/WSA-Community/WSAGAScript) - Scripts to install Google Apps into a WSA image. Plus optional root
 - [MichaelCade/90DaysOfDevOps](https://github.com/MichaelCade/90DaysOfDevOps) - This repository started out as a learning in public project for myself and has now become a structured learning map for many in the community. We have 3 years under our belt covering all things DevOps
-- [axtloss/flatpaks](https://github.com/axtloss/flatpaks) - random stuff i packaged as flatpak
+- [angellarp/flatpaks](https://github.com/angellarp/flatpaks) - random stuff i packaged as flatpak
 - [dylanaraps/neofetch](https://github.com/dylanaraps/neofetch) - 🖼️  A command-line system information tool written in bash 3.2+
 - [sodaliterocks/sodalite](https://github.com/sodaliterocks/sodalite) - 🪨 A Pantheon experience for rpm-ostree
 - [IlanCosman/tide](https://github.com/IlanCosman/tide) - 🌊 The ultimate Fish prompt.
