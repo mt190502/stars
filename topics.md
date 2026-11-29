@@ -1932,7 +1932,7 @@
 - [dremin/RetroBar](https://github.com/dremin/RetroBar) - Classic Windows 95, 98, Me, 2000, XP, Vista taskbar for modern versions of Windows
 - [rotemdan/ExportCookies](https://github.com/rotemdan/ExportCookies) - WebExtension to export cookies to a Netscape format cookies.txt file.
 - [GNOME/zenity](https://github.com/GNOME/zenity) - Read-only mirror of https://gitlab.gnome.org/GNOME/zenity
-- [axtloss/flatpaks](https://github.com/axtloss/flatpaks) - random stuff i packaged as flatpak
+- [angellarp/flatpaks](https://github.com/angellarp/flatpaks) - random stuff i packaged as flatpak
 - [mt190502/my-empty-obsidian-vault](https://github.com/mt190502/my-empty-obsidian-vault) - 
 - [mozilla/side-view](https://github.com/mozilla/side-view) - An experiment with opening mobile views of pages in the sidebar
 - [silenc3r/fedora-better-fonts](https://github.com/silenc3r/fedora-better-fonts) - Better looking fonts for Fedora
