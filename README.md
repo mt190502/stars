@@ -222,6 +222,7 @@
 
 ## C++ 
 
+- [yorunoken/strata-9060xt](https://github.com/yorunoken/strata-9060xt) - Qwen4-35B-A3B on the 16 GB Radeon RX 9060 XT. Tuned Strata HIP engine, local web chat, and text and image API for Linux.
 - [ValveSoftware/gamescope](https://github.com/ValveSoftware/gamescope) - SteamOS session compositing window manager
 - [ksnip/ksnip](https://github.com/ksnip/ksnip) - ksnip the cross-platform screenshot and annotation tool
 - [vicinaehq/vicinae](https://github.com/vicinaehq/vicinae) - A focused launcher for your desktop - native, fast, extensible
