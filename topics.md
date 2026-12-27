@@ -1680,6 +1680,7 @@
 
 ## others 
 
+- [yorunoken/strata-9060xt](https://github.com/yorunoken/strata-9060xt) - Qwen4-35B-A3B on the 16 GB Radeon RX 9060 XT. Tuned Strata HIP engine, local web chat, and text and image API for Linux.
 - [SaumonNet/proxmox-nixos](https://github.com/SaumonNet/proxmox-nixos) - The Proxmox Hypervisor, on NixOS [maintainers=@camillemndn @julienmalka]
 - [manic-systems/tack](https://github.com/manic-systems/tack) - a full-featured nix pinning system
 - [progrium/minipg](https://github.com/progrium/minipg) - SQLite and PostgreSQL had a baby
